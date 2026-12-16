@@ -88,6 +88,19 @@ if command -v mise >/dev/null 2>&1; then
   mise install
 fi
 
+# browse (https://opencode.ai/product/browse): lets coding agents drive Chrome
+# through its extension. It is not in Homebrew, so run its installer only when
+# the binary is missing; it updates itself afterwards. The installer adds the
+# MCP server to Claude Code and OpenCode and pairs the Chrome extension.
+# --no-modify-path: ~/.local/bin is already on PATH via zprofile/zshrc, and
+# letting it edit ~/.zshrc would write into this repo through the symlink.
+if [ -x "$HOME/.local/bin/browse" ]; then
+  echo "browse already installed; skipping (it updates itself)."
+else
+  echo "Installing browse..."
+  curl -fsSL https://opencode.ai/browse/install | bash -s -- --agent claude opencode --no-modify-path
+fi
+
 # Optional: company/work-specific config that doesn't belong in this public
 # repo. Only runs if that sibling repo actually exists - a plain clone of
 # this repo works fine without it.

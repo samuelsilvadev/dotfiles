@@ -38,6 +38,18 @@ for link in "$HOME/.zshrc" "$HOME/.zprofile" "$HOME/.gitconfig" "$HOME/.tool-ver
   esac
 done
 
+# 3b. browse is installed and a browser is paired with it (install.sh runs its installer).
+browse_bin="$HOME/.local/bin/browse"
+if [ -x "$browse_bin" ]; then
+  pairing="$("$browse_bin" status --json 2>/dev/null | jq -r '.pairingState // empty')"
+  case "$pairing" in
+    ""|unpaired) fail "browse has no paired browser; run: browse pair" ;;
+    *) pass "browse paired ($pairing)" ;;
+  esac
+else
+  fail "browse not installed (run ./install.sh)"
+fi
+
 # 4. Fresh login shell, empty environment, so inherited PATH cannot hide a problem.
 #    Runtimes must resolve under mise; brew tools under the Homebrew prefix.
 # The script below is meant to expand inside the fresh zsh, not here.

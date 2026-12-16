@@ -36,7 +36,7 @@ cd ~/projects/projects/dotfiles
 ./install.sh
 ```
 
-`install.sh` symlinks each file into place under `$HOME`, runs `brew bundle` for the `Brewfile`, then `mise install` for `tool-versions`, and enables the pre-commit hook. If something already exists there and isn't already a symlink, it's backed up first (`<file>.backup.<timestamp>`) rather than overwritten.
+`install.sh` symlinks each file into place under `$HOME`, runs `brew bundle` for the `Brewfile`, then `mise install` for `tool-versions`, and enables the pre-commit hook. If [browse](https://opencode.ai/product/browse) is missing, it runs its installer too: that adds the `browse` MCP server to Claude Code and OpenCode and walks you through pairing the Chrome extension (it is not in Homebrew and updates itself). If something already exists there and isn't already a symlink, it's backed up first (`<file>.backup.<timestamp>`) rather than overwritten.
 
 If `../dotfiles-private` exists next to this repo, `install.sh` runs its `install.sh` too, at the end. That repo is private/company-specific config (not published here) — see [dotfiles-private](https://github.com/<you>/dotfiles-private). Cloning just this repo works fine without it.
 
