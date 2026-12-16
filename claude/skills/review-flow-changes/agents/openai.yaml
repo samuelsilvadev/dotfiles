@@ -1,0 +1,3 @@
+interface:
+  display_name: "Review Flow Changes"
+  short_description: "Follow changed code through its callers to find ordering, retry and concurrency bugs"
