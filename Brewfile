@@ -61,7 +61,6 @@ brew "ffmpeg"
 
 # ---------- Runtimes / CLIs that used to come from install scripts ----------
 brew "bun"           # BUN_INSTALL=~/.bun still holds global packages (zshrc)
-brew "uv"
 brew "opencode"
 brew "herdr"         # agent multiplexer; herdr/config.toml is linked by install.sh
 
