@@ -14,6 +14,7 @@ for personal use. Thank you to the original authors — go check out their work.
 | `socratic-discovery-en` | [SevenTianyu](https://github.com/SevenTianyu) | [SevenTianyu/socratic-discovery-skills](https://github.com/SevenTianyu/socratic-discovery-skills/blob/main/socratic-discovery-en/SKILL.md) |
 | `founder-board`, `founder-brand`, `founder-cfo`, `founder-competitors`, `founder-consumer`, `founder-launch`, `founder-marketing`, `founder-offer`, `founder-ops`, `founder-plan`, `founder-pricing` | [Jake Schincariol](https://github.com/Jakeschincariol) | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) (MIT) |
 | `grill-me`, `grill-with-docs`, `improve-codebase-architecture`, `retro`, `teach`, `writing-for-agents` | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills) (MIT) |
+| `skill-diet` | [Nico Bailon](https://github.com/nicobailon) | [nicobailon/skill-diet](https://github.com/nicobailon/skill-diet/tree/main/skills/skill-diet) (MIT) |
 
 Everything else in this directory is either written from scratch or modified
 enough from an original that it's no longer a faithful copy — but if you
