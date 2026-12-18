@@ -133,6 +133,13 @@ source <(fzf --zsh)
 
 # zoxide: `z <dir>` jumps to frequently-used directories. `zi` for interactive.
 eval "$(zoxide init zsh)"
+z() {
+  if [[ "$*" == "." ]]; then
+    zed .
+  else
+    __zoxide_z "$@"
+  fi
+}
 
 # atuin: SQLite-backed shell history with search. Loaded last so it owns ctrl-r.
 # --disable-up-arrow keeps plain up-arrow scrolling through recent history
