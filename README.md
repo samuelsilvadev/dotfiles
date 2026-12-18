@@ -20,6 +20,9 @@ dotfiles/
 │   └── config.toml
 ├── herdr/
 │   └── config.toml
+├── zed/
+│   ├── settings.json  (matched to the Cursor setup)
+│   └── keymap.json
 ├── scripts/
 │   ├── check           (static checks; the pre-commit hook runs it)
 │   └── doctor          (checks this machine against the repo)

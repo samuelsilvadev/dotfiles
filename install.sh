@@ -19,6 +19,8 @@ SOURCES=(
   "ghostty"
   "mise/config.toml"
   "herdr/config.toml"
+  "zed/settings.json"
+  "zed/keymap.json"
 )
 
 # corresponding $HOME targets, same order as SOURCES
@@ -34,6 +36,8 @@ TARGETS=(
   "$HOME/.config/ghostty"
   "$HOME/.config/mise/config.toml"
   "$HOME/.config/herdr/config.toml"   # only the config; the rest of that dir is runtime state
+  "$HOME/.config/zed/settings.json"   # only these two files; Zed keeps its own data in that dir
+  "$HOME/.config/zed/keymap.json"
 )
 
 for i in "${!SOURCES[@]}"; do

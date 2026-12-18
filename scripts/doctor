@@ -30,7 +30,7 @@ else
 fi
 
 # 3. Symlinks from install.sh point into the repo.
-for link in "$HOME/.zshrc" "$HOME/.zprofile" "$HOME/.gitconfig" "$HOME/.tool-versions" "$HOME/.config/mise/config.toml" "$HOME/.config/herdr/config.toml"; do
+for link in "$HOME/.zshrc" "$HOME/.zprofile" "$HOME/.gitconfig" "$HOME/.tool-versions" "$HOME/.config/mise/config.toml" "$HOME/.config/herdr/config.toml" "$HOME/.config/zed/settings.json" "$HOME/.config/zed/keymap.json"; do
   target="$(readlink "$link" 2>/dev/null || true)"
   case "$target" in
     "$DOTFILES_DIR"/*) pass "$link -> repo" ;;

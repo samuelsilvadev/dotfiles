@@ -1,0 +1,215 @@
+// Zed settings, matched to the Cursor setup (Dracula, Menlo, sidebar left,
+// terminal bottom, AI right).
+// All options: run `zed: open default settings` from the command palette.
+{
+  // ---------- Keys ----------
+  "base_keymap": "Cursor",
+
+  // ---------- Fonts ----------
+  // Cursor runs at window zoom 2 (x1.44), so its 14px editor font is ~20px here.
+  // Cursor asks for Meslo, which is not installed, so what it draws is Menlo.
+  "buffer_font_family": "Menlo",
+  "buffer_font_fallbacks": ["FiraCode Nerd Font Mono"],
+  "buffer_font_features": { "calt": false },
+  "buffer_font_size": 20,
+  "buffer_line_height": { "custom": 1.5 },
+  "ui_font_family": ".SystemUIFont",
+  "ui_font_size": 24,
+  "agent_buffer_font_size": 20,
+  "git_commit_buffer_font_size": 20,
+
+  // ---------- Theme ----------
+  "theme": "Dracula",
+  "icon_theme": "Material Icon Theme",
+  // Zed's Dracula uses purple, see-through chrome. These are the colours of the
+  // Dracula theme in Cursor.
+  "theme_overrides": {
+    "Dracula": {
+      "background.appearance": "opaque",
+      "background": "#21222cff",
+      "surface.background": "#21222cff",
+      "elevated_surface.background": "#21222cff",
+      "border": "#191a21ff",
+      "border.variant": "#191a21ff",
+      "border.focused": "#6272a4ff",
+      "border.selected": "#6272a4ff",
+      "pane_group.border": "#bd93f9ff",
+      "pane.focused_border": "#6272a4ff",
+      "panel.focused_border": "#6272a4ff",
+
+      "title_bar.background": "#21222cff",
+      "title_bar.inactive_background": "#191a21ff",
+      "status_bar.background": "#191a21ff",
+      "tab_bar.background": "#191a21ff",
+      "tab.active_background": "#282a36ff",
+      "tab.inactive_background": "#21222cff",
+      "toolbar.background": "#282a36ff",
+      "panel.background": "#21222cff",
+      "panel.overlay_background": "#21222cff",
+
+      "element.background": "#44475aff",
+      "element.hover": "#44475a75",
+      "element.active": "#44475aff",
+      "element.selected": "#44475aff",
+      "ghost_element.hover": "#44475a75",
+      "ghost_element.active": "#44475aff",
+      "ghost_element.selected": "#44475aff",
+      "drop_target.background": "#44475a70",
+
+      // Zed draws both file tree names and inactive tabs with text.muted; Cursor
+      // has the tree white and the tabs #6272a4, so this sits nearer the tree.
+      "text.muted": "#c3c6d8ff",
+      "text.placeholder": "#6272a4ff",
+      "text.disabled": "#6272a4ff",
+      "text.accent": "#8be9fdff",
+      "icon.muted": "#c3c6d8ff",
+      "icon.accent": "#ff79c6ff",
+
+      "editor.active_line.background": "#44475a40",
+      "editor.line_number": "#6272a4ff",
+      "editor.active_line_number": "#f8f8f2ff",
+      "editor.indent_guide": "#ffffff1a",
+      "editor.indent_guide_active": "#ffffff45",
+      "editor.invisible": "#ffffff1a",
+      "editor.wrap_guide": "#ffffff1a",
+      "editor.document_highlight.read_background": "#8be9fd50",
+      "editor.document_highlight.write_background": "#50fa7b50",
+      "search.match_background": "#ffffff40",
+      "search.active_match_background": "#ffb86c80",
+      "scrollbar.thumb.background": "#79797966",
+      "scrollbar.thumb.hover_background": "#646464b3",
+      "scrollbar.track.background": "#282a36ff",
+      "scrollbar.track.border": "#282a36ff",
+
+      "created": "#50fa7bff",
+      "modified": "#8be9fdff",
+      "deleted": "#ff5555ff",
+      "conflict": "#ffb86cff",
+      "ignored": "#6272a4ff",
+      "error": "#ff5555ff",
+      "warning": "#ffb86cff",
+
+      "terminal.background": "#282a36ff",
+      "terminal.ansi.background": "#282a36ff",
+      "terminal.ansi.blue": "#bd93f9ff",
+      "terminal.ansi.bright_black": "#6272a4ff",
+      "terminal.ansi.bright_white": "#ffffffff",
+
+      // Bracket pairs, in Cursor's nesting order.
+      "accents": ["#f8f8f2ff", "#ff79c6ff", "#8be9fdff", "#50fa7bff", "#bd93f9ff", "#ffb86cff"],
+      "players": [{ "cursor": "#f8f8f2ff", "background": "#bd93f9ff", "selection": "#44475aff" }],
+
+      "syntax": {
+        "attribute": { "color": "#50fa7bff", "font_style": "italic" },
+        "boolean": { "color": "#bd93f9ff" },
+        "comment.doc": { "color": "#6272a4ff" },
+        "property": { "color": "#f8f8f2ff" },
+        "property.json_key": { "color": "#8be9fdff" },
+        "punctuation": { "color": "#f8f8f2ff" },
+        "punctuation.delimiter": { "color": "#f8f8f2ff" },
+        "string.regex": { "color": "#f1fa8cff" },
+        "tag.component.jsx": { "color": "#8be9fdff", "font_style": "italic" },
+        "type": { "color": "#8be9fdff", "font_style": "italic" },
+        "type.class": { "color": "#8be9fdff", "font_style": "normal" }
+      }
+    }
+  },
+
+  // ---------- Editor ----------
+  "colorize_brackets": true,
+  "semantic_tokens": "combined",
+  "indent_guides": { "background_coloring": "indent_aware" }, // indent-rainbow
+  "git": { "inline_blame": { "show_commit_summary": true } }, // GitLens
+  "diff_view_style": "split",
+  "show_edit_predictions": false,
+  "tabs": { "file_icons": true, "git_status": true, "show_diagnostics": "all" },
+
+  // ---------- Layout ----------
+  "cli_default_open_behavior": "new_window",
+  "project_panel": {
+    "dock": "left",
+    "default_width": 515,
+    "auto_fold_dirs": false,
+    "folder_indicator": "both",
+    "indent_size": 12
+  },
+  "outline_panel": { "dock": "left" },
+  "collaboration_panel": { "dock": "left" },
+  "git_panel": {
+    "dock": "left",
+    "tree_view": true,
+    "file_icons": true,
+    "folder_indicator": "both",
+    "entry_primary_click_action": "file_diff"
+  },
+  "agent": { "dock": "right", "threads_sidebar": { "position": "right" } },
+  "terminal": {
+    "dock": "bottom",
+    "font_size": 20,
+    "line_height": { "custom": 1.2 },
+    "max_scroll_history_lines": 100000
+  },
+
+  // ---------- Formatting ----------
+  // Like oxc.requireConfig in Cursor: format with the project's own oxfmt, and
+  // leave the file alone in projects without an oxfmt config. The Oxc extension
+  // would format those with oxfmt's defaults.
+  "formatter": {
+    "external": {
+      "command": "sh",
+      "arguments": [
+        "-c",
+        "if [ -f .oxfmtrc.json ] || [ -f .oxfmtrc.jsonc ]; then exec node_modules/.bin/oxfmt --stdin-filepath \"$1\"; else exec cat; fi",
+        "oxfmt",
+        "{buffer_path}"
+      ]
+    }
+  },
+  "code_actions_on_format": { "source.fixAll.eslint": true },
+  "languages": {
+    "CSS": { "format_on_save": "on" },
+    "SCSS": { "format_on_save": "on", "tab_size": 2 },
+    "JSON": { "format_on_save": "on" },
+    "JSONC": { "format_on_save": "on" },
+    "JavaScript": {
+      "format_on_save": "on",
+      "language_servers": ["tsgo", "!vtsls", "!typescript-language-server", "!oxfmt", "..."]
+    },
+    "TypeScript": {
+      "format_on_save": "on",
+      "language_servers": ["tsgo", "!vtsls", "!typescript-language-server", "!oxfmt", "..."]
+    },
+    "TSX": {
+      "format_on_save": "on",
+      "language_servers": ["tsgo", "!vtsls", "!typescript-language-server", "!oxfmt", "..."]
+    },
+    "Go": { "formatter": "language_server" },
+    "Rust": { "formatter": "language_server" },
+    "Ruby": {
+      "formatter": "language_server",
+      "language_servers": ["ruby-lsp", "!solargraph", "!rubocop", "..."]
+    }
+  },
+
+  // ---------- Extensions ----------
+  "auto_install_extensions": {
+    "dockerfile": true,
+    "dracula": true,
+    "git-firefly": true,
+    "haml": true,
+    "html": true,
+    "make": true,
+    "material-icon-theme": true,
+    "oxc": true,
+    "ruby": true,
+    "scss": true,
+    "toml": true,
+    "tsgo": true
+  },
+  "context_servers": {
+    "browse": {
+      "command": "/Users/samuelsilva/.local/bin/browse",
+      "args": ["mcp"]
+    }
+  }
+}

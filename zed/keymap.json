@@ -1,0 +1,10 @@
+// Zed keymap, on top of "base_keymap": "Cursor" in settings.json.
+// All defaults: run `zed: open default keymap` from the command palette.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-shift-2": "text_finder::Toggle" // quick text search
+    }
+  }
+]
