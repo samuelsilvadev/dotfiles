@@ -99,7 +99,7 @@ cask "zed"           # zed/settings.json and keymap.json are linked by install.s
 cask "t3-code", args: { adopt: true }   # the app writes the `t3` CLI to ~/.local/bin on first launch
 cask "font-fira-code-nerd-font"   # icons for starship/eza/lazygit (ghostty/config)
 cask "gcloud-cli"    # path/completion sourced in zshrc
-cask "orbstack"      # docker/linux VMs (zprofile sources its shell init)
+cask "orbstack", args: { adopt: true }   # docker/linux VMs (zprofile sources its shell init)
 cask "ngrok"
 cask "keycastr"
 cask "anomalyco/tap/hex"
