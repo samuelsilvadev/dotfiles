@@ -7,6 +7,7 @@ for personal use. Thank you to the original authors — go check out their work.
 | --- | --- | --- |
 | `bro` | [dmmulroy](https://github.com/dmmulroy) | [dmmulroy/.dotfiles](https://github.com/dmmulroy/.dotfiles/blob/main/home/.agents/skills/bro/SKILL.md) |
 | `review-animations` | [Emil Kowalski](https://github.com/emilkowalski) ([animations.dev](https://animations.dev)) | [emilkowalski/skills](https://github.com/emilkowalski/skills/blob/main/skills/review-animations/SKILL.md) |
+| `apple-design`, `prototype` | [Emil Kowalski](https://github.com/emilkowalski) | [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT) |
 | `thermo-nuclear-code-quality-review` | [Cursor](https://github.com/cursor) | [cursor/plugins](https://github.com/cursor/plugins/blob/main/cursor-team-kit/skills/thermo-nuclear-code-quality-review/SKILL.md) |
 | `find-skills` | [Vercel](https://github.com/vercel-labs) | [vercel-labs/skills](https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md) |
 | `write-discoverable-code` | [Modem](https://github.com/modem-dev) | [modem-dev/skills](https://github.com/modem-dev/skills/tree/main/write-discoverable-code) (MIT) |
