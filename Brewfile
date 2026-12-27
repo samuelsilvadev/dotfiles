@@ -84,17 +84,18 @@ brew "postgresql@18"
 # adopt: true takes over an app already in /Applications (installed outside
 # brew) instead of failing or reinstalling it. A no-op on a fresh machine.
 #
-# Adopting an app that already exists needs your terminal to have macOS
-# "App Management" permission, or brew fails with "chgrp: Operation not
-# permitted" on files inside the app. Fix: System Settings > Privacy &
-# Security > App Management > enable your terminal (Ghostty), then re-run
-# `brew install --cask --adopt <app>`. Not needed on a fresh machine.
+# Installing or adopting an app can need your terminal to have macOS "App
+# Management" permission, even on a fresh machine, or brew fails with "chgrp:
+# Operation not permitted" on files inside the app. Fix: System Settings >
+# Privacy & Security > App Management > enable the terminal you run this from,
+# then restart it. Re-run `brew install --cask --adopt <app>` for an app that
+# was already there, or `--force <app>` if a failed install left it behind.
 #
 # Third-party tap casks/formulae must be trusted before brew loads them;
 # install.sh does that (see its "Trusting third-party taps" step).
 cask "ghostty", args: { adopt: true }
 cask "aerospace"
-cask "cursor", args: { adopt: true }
+cask "grok-build-app", args: { adopt: true }   # Cursor, renamed; still provides the `cursor` command
 cask "zed"           # zed/settings.json and keymap.json are linked by install.sh
 cask "t3-code", args: { adopt: true }   # the app writes the `t3` CLI to ~/.local/bin on first launch
 cask "font-fira-code-nerd-font"   # icons for starship/eza/lazygit (ghostty/config)
