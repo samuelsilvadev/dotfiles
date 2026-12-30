@@ -58,7 +58,7 @@ used="$( { sed -nE 's/^[[:space:]]*alias [A-Za-z0-9_]+="([A-Za-z0-9_-]+).*/\1/p'
 # pnpm ships from tool-versions (mise) under the same name. Anything else must match a Brewfile entry.
 missing_cmds=""
 for cmd in $used; do
-  printf '%s\n' "$provided" | grep -qx "$cmd" || missing_cmds="$missing_cmds $cmd"
+  grep -qx "$cmd" <<< "$provided" || missing_cmds="$missing_cmds $cmd"
 done
 if [ -z "$missing_cmds" ]; then
   pass "every command zsh/zshrc wires up is in Brewfile or tool-versions"
@@ -71,7 +71,7 @@ fi
 kegs="$(sed -nE 's|.*/opt/homebrew/opt/([A-Za-z0-9@._+-]+)/.*|\1|p' zsh/zshrc zsh/zprofile | sort -u)"
 missing_kegs=""
 for keg in $kegs; do
-  printf '%s\n' "$provided" | grep -qx "$keg" || missing_kegs="$missing_kegs $keg"
+  grep -qx "$keg" <<< "$provided" || missing_kegs="$missing_kegs $keg"
 done
 if [ -z "$missing_kegs" ]; then
   pass "every /opt/homebrew/opt path in the shell files is in the Brewfile"
