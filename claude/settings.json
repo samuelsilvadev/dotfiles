@@ -19,5 +19,6 @@
   "effortLevel": "low",
   "theme": "light",
   "voiceEnabled": false,
-  "mcpServers": {}
+  "mcpServers": {},
+  "tui": "fullscreen"
 }
